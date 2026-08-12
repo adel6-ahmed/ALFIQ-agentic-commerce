@@ -1,0 +1,521 @@
+{
+  "envelope": {
+    "source": "ALFIQ Copper (https://alfiqcopper.com) — E-trink Global case study snapshot",
+    "snapshot_date": "2026-08-09",
+    "currency": "USD",
+    "sha256": "4d4d7e2a5aca0d066a7a3815590246da5ff40a0ad09423bb1d6d7cd369092651",
+    "declared_product_count": 40,
+    "actual_product_count": 40,
+    "product_count_matches": true,
+    "loader_warnings": []
+  },
+  "schema_and_missing_values": {
+    "field_presence": {
+      "id": {
+        "key_present": 40,
+        "key_absent": 0,
+        "present_but_null": 0,
+        "usable": 40
+      },
+      "name": {
+        "key_present": 40,
+        "key_absent": 0,
+        "present_but_null": 0,
+        "usable": 40
+      },
+      "url": {
+        "key_present": 40,
+        "key_absent": 0,
+        "present_but_null": 0,
+        "usable": 40
+      },
+      "price": {
+        "key_present": 40,
+        "key_absent": 0,
+        "present_but_null": 0,
+        "usable": 40
+      },
+      "price_max": {
+        "key_present": 39,
+        "key_absent": 1,
+        "present_but_null": 26,
+        "usable": 13
+      },
+      "currency": {
+        "key_present": 40,
+        "key_absent": 0,
+        "present_but_null": 0,
+        "usable": 40
+      },
+      "stock_status": {
+        "key_present": 40,
+        "key_absent": 0,
+        "present_but_null": 0,
+        "usable": 40
+      },
+      "category": {
+        "key_present": 40,
+        "key_absent": 0,
+        "present_but_null": 1,
+        "usable": 39
+      },
+      "rating": {
+        "key_present": 40,
+        "key_absent": 0,
+        "present_but_null": 12,
+        "usable": 28
+      },
+      "review_count": {
+        "key_present": 40,
+        "key_absent": 0,
+        "present_but_null": 1,
+        "usable": 39
+      }
+    },
+    "keys_absent_from_some_records": {
+      "price_max": [
+        "ALF-0028"
+      ]
+    }
+  },
+  "price": {
+    "numeric_count": 37,
+    "string_count": 3,
+    "string_examples": [
+      {
+        "id": "ALF-0004",
+        "raw": "$456.00",
+        "parsed": 456.0
+      },
+      {
+        "id": "ALF-0019",
+        "raw": "189,00 USD",
+        "parsed": 189.0
+      },
+      {
+        "id": "ALF-0037",
+        "raw": "302",
+        "parsed": 302.0
+      }
+    ],
+    "price_max_states": {
+      "key_absent": [
+        "ALF-0028"
+      ],
+      "present_null_single_price": 26,
+      "present_valued_variant_range": [
+        "ALF-0006",
+        "ALF-0007",
+        "ALF-0008",
+        "ALF-0009",
+        "ALF-0010",
+        "ALF-0011",
+        "ALF-0027",
+        "ALF-0033",
+        "ALF-0034",
+        "ALF-0035",
+        "ALF-0036",
+        "ALF-0037",
+        "ALF-0038"
+      ]
+    }
+  },
+  "stock": {
+    "raw_value_counts": {
+      "IN STOCK": 1,
+      "Out Of Stock": 1,
+      "in_stock": 37,
+      "out_of_stock": 1
+    },
+    "normalized_counts": {
+      "IN_STOCK": 38,
+      "OUT_OF_STOCK": 2
+    }
+  },
+  "category": {
+    "raw_value_counts": {
+      "'  spa & wellness  '": 1,
+      "'ALFIQ x Copper Design Collection'": 1,
+      "'Barware'": 1,
+      "'Coffee & Tea Pots'": 3,
+      "'Copper Bullion Bars'": 5,
+      "'Copper Drinkware'": 7,
+      "'Copper Pendant Lights'": 3,
+      "'Home Accessories'": 1,
+      "'Kitchen Utensils'": 2,
+      "'Oil Dispensers'": 2,
+      "'Sinks'": 3,
+      "'Spa & Wellness'": 9,
+      "'design collection'": 1,
+      "None": 1
+    },
+    "canonical_mapping": {
+      "ALFIQ x Copper Design Collection": [
+        "ALFIQ x Copper Design Collection",
+        "design collection"
+      ],
+      "Barware": [
+        "Barware"
+      ],
+      "Coffee & Tea Pots": [
+        "Coffee & Tea Pots"
+      ],
+      "Copper Bullion Bars": [
+        "Copper Bullion Bars"
+      ],
+      "Copper Drinkware": [
+        "Copper Drinkware"
+      ],
+      "Copper Pendant Lights": [
+        "Copper Pendant Lights"
+      ],
+      "Home Accessories": [
+        "Home Accessories"
+      ],
+      "Kitchen Utensils": [
+        "Kitchen Utensils"
+      ],
+      "Oil Dispensers": [
+        "Oil Dispensers"
+      ],
+      "Sinks": [
+        "Sinks"
+      ],
+      "Spa & Wellness": [
+        "  spa & wellness  ",
+        "Spa & Wellness"
+      ]
+    },
+    "missing_category": [
+      "ALF-0016"
+    ],
+    "inferred": {
+      "ALF-0016": "Copper Drinkware"
+    }
+  },
+  "ratings_and_reviews": {
+    "null_rating_with_zero_reviews": [
+      "ALF-0012",
+      "ALF-0015",
+      "ALF-0020",
+      "ALF-0021",
+      "ALF-0022",
+      "ALF-0023",
+      "ALF-0024",
+      "ALF-0026",
+      "ALF-0035",
+      "ALF-0037",
+      "ALF-0038",
+      "ALF-0040"
+    ],
+    "string_rating": {
+      "ALF-0013": "5,0"
+    },
+    "rating_present_review_count_unknown": [
+      "ALF-0025"
+    ],
+    "review_count_state_counts": {
+      "known": 27,
+      "zero": 12,
+      "unknown": 1
+    },
+    "observed_rating_range": [
+      4.9,
+      5.0
+    ],
+    "observed_review_count_range": [
+      1,
+      50
+    ],
+    "degeneracy_note": "Every non-null rating falls in a 0.1-wide band, so sorting by rating alone separates almost nothing. Relevance and constraint satisfaction dominate ranking; rating confidence is used only as a documented tie-break."
+  },
+  "duplicates": {
+    "duplicate_ids": {},
+    "duplicate_urls": {}
+  },
+  "invalid_values": {
+    "non_positive_price": [],
+    "inverted_price_range": [],
+    "malformed_url": [],
+    "unexpected_currency": [],
+    "missing_price": []
+  },
+  "price_outliers_by_category": {
+    "ALFIQ x Copper Design Collection": {
+      "status": "insufficient_sample",
+      "n": 2,
+      "min_required": 5
+    },
+    "Barware": {
+      "status": "insufficient_sample",
+      "n": 1,
+      "min_required": 5
+    },
+    "Coffee & Tea Pots": {
+      "status": "insufficient_sample",
+      "n": 3,
+      "min_required": 5
+    },
+    "Copper Bullion Bars": {
+      "status": "evaluated",
+      "n": 5,
+      "median_price": 228.0,
+      "threshold_modified_z": 3.5,
+      "outliers": []
+    },
+    "Copper Drinkware": {
+      "status": "evaluated",
+      "n": 8,
+      "median_price": 138.5,
+      "threshold_modified_z": 3.5,
+      "outliers": []
+    },
+    "Copper Pendant Lights": {
+      "status": "insufficient_sample",
+      "n": 3,
+      "min_required": 5
+    },
+    "Home Accessories": {
+      "status": "insufficient_sample",
+      "n": 1,
+      "min_required": 5
+    },
+    "Kitchen Utensils": {
+      "status": "insufficient_sample",
+      "n": 2,
+      "min_required": 5
+    },
+    "Oil Dispensers": {
+      "status": "insufficient_sample",
+      "n": 2,
+      "min_required": 5
+    },
+    "Sinks": {
+      "status": "insufficient_sample",
+      "n": 3,
+      "min_required": 5
+    },
+    "Spa & Wellness": {
+      "status": "evaluated",
+      "n": 10,
+      "median_price": 246.85,
+      "threshold_modified_z": 3.5,
+      "outliers": []
+    }
+  },
+  "normalization_defects": {
+    "counts": {
+      "category_alias_mapped": 1,
+      "category_inferred": 1,
+      "category_missing": 1,
+      "category_whitespace_case": 1,
+      "name_whitespace": 1,
+      "price_max_key_absent": 1,
+      "price_parsed_from_string": 3,
+      "price_range": 13,
+      "rating_missing": 12,
+      "rating_parsed_from_string": 1,
+      "review_count_unknown": 1,
+      "stock_spelling_normalized": 2
+    },
+    "per_product": [
+      {
+        "id": "ALF-0004",
+        "defects": [
+          "price_parsed_from_string"
+        ]
+      },
+      {
+        "id": "ALF-0006",
+        "defects": [
+          "price_range"
+        ]
+      },
+      {
+        "id": "ALF-0007",
+        "defects": [
+          "category_whitespace_case",
+          "price_range"
+        ]
+      },
+      {
+        "id": "ALF-0008",
+        "defects": [
+          "price_range"
+        ]
+      },
+      {
+        "id": "ALF-0009",
+        "defects": [
+          "price_range"
+        ]
+      },
+      {
+        "id": "ALF-0010",
+        "defects": [
+          "price_range",
+          "stock_spelling_normalized"
+        ]
+      },
+      {
+        "id": "ALF-0011",
+        "defects": [
+          "price_range"
+        ]
+      },
+      {
+        "id": "ALF-0012",
+        "defects": [
+          "rating_missing"
+        ]
+      },
+      {
+        "id": "ALF-0013",
+        "defects": [
+          "rating_parsed_from_string"
+        ]
+      },
+      {
+        "id": "ALF-0015",
+        "defects": [
+          "rating_missing"
+        ]
+      },
+      {
+        "id": "ALF-0016",
+        "defects": [
+          "category_inferred",
+          "category_missing"
+        ]
+      },
+      {
+        "id": "ALF-0019",
+        "defects": [
+          "price_parsed_from_string"
+        ]
+      },
+      {
+        "id": "ALF-0020",
+        "defects": [
+          "rating_missing"
+        ]
+      },
+      {
+        "id": "ALF-0021",
+        "defects": [
+          "rating_missing"
+        ]
+      },
+      {
+        "id": "ALF-0022",
+        "defects": [
+          "rating_missing"
+        ]
+      },
+      {
+        "id": "ALF-0023",
+        "defects": [
+          "rating_missing"
+        ]
+      },
+      {
+        "id": "ALF-0024",
+        "defects": [
+          "rating_missing"
+        ]
+      },
+      {
+        "id": "ALF-0025",
+        "defects": [
+          "review_count_unknown"
+        ]
+      },
+      {
+        "id": "ALF-0026",
+        "defects": [
+          "rating_missing"
+        ]
+      },
+      {
+        "id": "ALF-0027",
+        "defects": [
+          "price_range"
+        ]
+      },
+      {
+        "id": "ALF-0028",
+        "defects": [
+          "price_max_key_absent"
+        ]
+      },
+      {
+        "id": "ALF-0031",
+        "defects": [
+          "stock_spelling_normalized"
+        ]
+      },
+      {
+        "id": "ALF-0033",
+        "defects": [
+          "price_range"
+        ]
+      },
+      {
+        "id": "ALF-0034",
+        "defects": [
+          "name_whitespace",
+          "price_range"
+        ]
+      },
+      {
+        "id": "ALF-0035",
+        "defects": [
+          "price_range",
+          "rating_missing"
+        ]
+      },
+      {
+        "id": "ALF-0036",
+        "defects": [
+          "price_range"
+        ]
+      },
+      {
+        "id": "ALF-0037",
+        "defects": [
+          "price_parsed_from_string",
+          "price_range",
+          "rating_missing"
+        ]
+      },
+      {
+        "id": "ALF-0038",
+        "defects": [
+          "price_range",
+          "rating_missing"
+        ]
+      },
+      {
+        "id": "ALF-0040",
+        "defects": [
+          "category_alias_mapped",
+          "rating_missing"
+        ]
+      }
+    ]
+  },
+  "summary_flags": [
+    "category_alias_mapped:1",
+    "category_inferred:1",
+    "category_missing:1",
+    "category_whitespace_case:1",
+    "name_whitespace:1",
+    "price_max_key_absent:1",
+    "price_parsed_from_string:3",
+    "price_range:13",
+    "rating_missing:12",
+    "rating_parsed_from_string:1",
+    "review_count_unknown:1",
+    "stock_spelling_normalized:2"
+  ]
+}

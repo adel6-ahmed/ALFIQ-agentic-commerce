@@ -1,0 +1,235 @@
+{
+  "run_id": "0187c0b9ca5d",
+  "timestamp": "2026-08-11T23:45:05Z",
+  "match_status": "exact_match",
+  "partial_reason": [],
+  "clarification": {
+    "required": false,
+    "reason_code": null,
+    "message": null
+  },
+  "query": {
+    "raw": "100 dolar altında, iyi puanlı, hediyelik bir ürün öner",
+    "language": "tr",
+    "parsed_intent": {
+      "hard_constraints": {
+        "per_product": {
+          "max_price_per_item_usd": 100.0,
+          "requires_in_stock": false,
+          "mandatory_category": null
+        },
+        "basket": {
+          "budget_amount_raw": 100.0,
+          "budget_currency_raw": "USD",
+          "total_budget_usd": null,
+          "budget_interpretation": "per_item"
+        }
+      },
+      "soft_preferences": {
+        "buyer_context": null,
+        "occasion": "gift",
+        "category_hints": [],
+        "rating_preference": true
+      },
+      "provenance": {
+        "requested_item_count": "explicit_in_text",
+        "rating_preference": "explicit_in_text",
+        "budget_currency_raw": "explicit_in_text",
+        "budget_amount_raw": "explicit_in_text",
+        "max_price_per_item_usd": "explicit_in_text",
+        "occasion": "explicit_in_text"
+      }
+    },
+    "resolved_assumptions": [
+      "'100' is read as a MAXIMUM PRICE PER PRODUCT because the request describes the product ('under X'), not the buyer's overall budget."
+    ],
+    "intent_source": "deterministic"
+  },
+  "fulfillment": {
+    "requested_item_count": 1,
+    "effective_max_results": 3,
+    "delivered_item_count": 1,
+    "status": "fulfilled"
+  },
+  "budget_policy": "optimistic_disclosed",
+  "relevance_threshold": 0.35,
+  "recommendations": [
+    {
+      "rank": 1,
+      "id": "ALF-0039",
+      "name": "Infinity Twist Copper Open Cuff Bracelet",
+      "url": "https://alfiqcopper.com/products/infinity-twist-copper-open-cuff-bracelet",
+      "price": {
+        "min": 49.0,
+        "max": null,
+        "is_range": false,
+        "currency": "USD",
+        "display": "$49.00"
+      },
+      "stock": "IN_STOCK",
+      "category_canonical": "ALFIQ x Copper Design Collection",
+      "category_inferred": null,
+      "rating": 5.0,
+      "review_count": 10,
+      "review_count_state": "known",
+      "rating_confidence": 4.9804,
+      "relevance": {
+        "lexical": 0.5,
+        "llm_level": "possible_match",
+        "combined": 0.58
+      },
+      "reason": "ALFIQ x Copper Design Collection kategorisi; stokta; fiyat $49.00; 5.0 puan (10 değerlendirme).",
+      "evidence": {
+        "matched_on": [],
+        "matched_terms": []
+      },
+      "data_caveats": []
+    }
+  ],
+  "fallback_alternatives": [
+    {
+      "id": "ALF-0029",
+      "name": "Handcrafted Red Copper Olive Oil Dispenser - 600ml Tin-Lined Vintage Pouring Jug",
+      "url": "https://alfiqcopper.com/products/handcrafted-red-copper-olive-oil-dispenser-600ml-tin-lined-vintage-pouring-jug-for-kitchen-table",
+      "price": {
+        "display": "$79.00"
+      },
+      "why_not_recommended": "valid candidate; the requested number of products was already met by higher-ranked items under the documented tie-break chain"
+    },
+    {
+      "id": "ALF-0032",
+      "name": "Handmade Hammered Copper Pet Bowl - Luxury Pet Dish with Engraved Bone Print Design",
+      "url": "https://alfiqcopper.com/products/handcrafted-hammered-copper-cat-bowl-luxury-pet-dish-with-engraved-paw-print-design-copy",
+      "price": {
+        "display": "$89.00"
+      },
+      "why_not_recommended": "valid candidate; the requested number of products was already met by higher-ranked items under the documented tie-break chain"
+    },
+    {
+      "id": "ALF-0016",
+      "name": "Handmade Pure Solid Copper Water Bottle 750ml",
+      "url": "https://alfiqcopper.com/products/handmade-pure-solid-copper-water-bottle-750ml",
+      "price": {
+        "display": "$88.00"
+      },
+      "why_not_recommended": "valid candidate; the requested number of products was already met by higher-ranked items under the documented tie-break chain"
+    },
+    {
+      "id": "ALF-0017",
+      "name": "Handmade Dark Copper Water Bottle 750ml",
+      "url": "https://alfiqcopper.com/products/handmade-dark-copper-water-bottle-750ml",
+      "price": {
+        "display": "$88.00"
+      },
+      "why_not_recommended": "valid candidate; the requested number of products was already met by higher-ranked items under the documented tie-break chain"
+    },
+    {
+      "id": "ALF-0027",
+      "name": "Handcrafted Dark Copper Turkish Coffee Pot - Heavy Duty Turkish Coffee Maker",
+      "url": "https://alfiqcopper.com/products/hand-hammered-copper-turkish-coffee-pot-handle-for-perfectly-brewed-coffee",
+      "price": {
+        "display": "$88.00 – $118.00"
+      },
+      "why_not_recommended": "valid candidate; the requested number of products was already met by higher-ranked items under the documented tie-break chain"
+    }
+  ],
+  "budget_check": {
+    "applicable": true,
+    "not_applicable_reason": null,
+    "sum_basis": "exact_total",
+    "min_possible_total": 49.0,
+    "max_possible_total": 49.0,
+    "policy_applied": "optimistic_disclosed",
+    "per_item_check": {
+      "applicable": true,
+      "cap_usd": 100.0,
+      "all_items_within_cap": true
+    },
+    "basket_total_check": {
+      "applicable": false,
+      "limit_usd": null,
+      "within_total_budget": null
+    }
+  },
+  "meta": {
+    "catalog_source": "snapshot",
+    "snapshot_date": "2026-08-09",
+    "snapshot_sha256": "4d4d7e2a5aca0d066a7a3815590246da5ff40a0ad09423bb1d6d7cd369092651",
+    "catalog_currency": "USD",
+    "products_considered": 40,
+    "shortlist_size": 10,
+    "assessments_received": 10,
+    "unscored_candidates": [],
+    "match_level_weights": {
+      "strong_match": 1.0,
+      "possible_match": 0.7,
+      "weak_match": 0.4,
+      "irrelevant": 0.0
+    },
+    "assembly_strategy": "exhaustive",
+    "combinations_evaluated": 6,
+    "provider": "offline_heuristic",
+    "model": null,
+    "fallback_triggered": false,
+    "llm_calls": 0,
+    "transport_retries": 0,
+    "repair_attempts": 0,
+    "repairs": [],
+    "fx": {
+      "rate": null,
+      "source": null,
+      "as_of": null
+    },
+    "latency_ms": 50,
+    "data_quality_flags": [
+      "category_alias_mapped",
+      "category_inferred",
+      "category_missing",
+      "category_whitespace_case",
+      "name_whitespace",
+      "price_max_key_absent",
+      "price_parsed_from_string",
+      "price_range",
+      "rating_missing",
+      "rating_parsed_from_string",
+      "review_count_unknown",
+      "stock_spelling_normalized"
+    ],
+    "policies": {
+      "effective_max_results": 3,
+      "relevance_floor": 0.35,
+      "shortlist_size": 12,
+      "offline_level_thresholds": [
+        [
+          0.75,
+          "strong_match"
+        ],
+        [
+          0.5,
+          "possible_match"
+        ],
+        [
+          0.35,
+          "weak_match"
+        ],
+        [
+          0.0,
+          "irrelevant"
+        ]
+      ],
+      "tie_break_chain": [
+        "total combined relevance (desc)",
+        "aggregate rating confidence (desc)",
+        "basket total (asc)",
+        "product ids (lexicographic)"
+      ],
+      "prompt_versions_used": [
+        "shortlist_scoring.v1",
+        "scoring_repair.v1"
+      ],
+      "prompts_present_but_unused": [
+        "intent_enrichment.v1"
+      ]
+    }
+  }
+}

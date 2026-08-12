@@ -1,0 +1,331 @@
+{
+  "run_id": "df480d61d0c7",
+  "timestamp": "2026-08-11T23:45:06Z",
+  "match_status": "exact_match",
+  "partial_reason": [],
+  "clarification": {
+    "required": false,
+    "reason_code": null,
+    "message": null
+  },
+  "query": {
+    "raw": "Türk kahvesi seven birine hediye arıyorum, stokta olsun",
+    "language": "tr",
+    "parsed_intent": {
+      "hard_constraints": {
+        "per_product": {
+          "max_price_per_item_usd": null,
+          "requires_in_stock": true,
+          "mandatory_category": null
+        },
+        "basket": {
+          "budget_amount_raw": null,
+          "budget_currency_raw": null,
+          "total_budget_usd": null,
+          "budget_interpretation": "not_applicable"
+        }
+      },
+      "soft_preferences": {
+        "buyer_context": null,
+        "occasion": "gift",
+        "category_hints": [
+          "Coffee & Tea Pots"
+        ],
+        "rating_preference": false
+      },
+      "provenance": {
+        "requires_in_stock": "explicit_in_text",
+        "category_hints": "inferred",
+        "occasion": "explicit_in_text"
+      }
+    },
+    "resolved_assumptions": [
+      "Category signals (Coffee & Tea Pots) describe the recipient or occasion, so they rank results but never exclude a product."
+    ],
+    "intent_source": "deterministic"
+  },
+  "fulfillment": {
+    "requested_item_count": null,
+    "effective_max_results": 3,
+    "delivered_item_count": 3,
+    "status": "no_explicit_target"
+  },
+  "budget_policy": "optimistic_disclosed",
+  "relevance_threshold": 0.35,
+  "recommendations": [
+    {
+      "rank": 1,
+      "id": "ALF-0027",
+      "name": "Handcrafted Dark Copper Turkish Coffee Pot - Heavy Duty Turkish Coffee Maker",
+      "url": "https://alfiqcopper.com/products/hand-hammered-copper-turkish-coffee-pot-handle-for-perfectly-brewed-coffee",
+      "price": {
+        "min": 88.0,
+        "max": 118.0,
+        "is_range": true,
+        "currency": "USD",
+        "display": "$88.00 – $118.00"
+      },
+      "stock": "IN_STOCK",
+      "category_canonical": "Coffee & Tea Pots",
+      "category_inferred": null,
+      "rating": 4.9,
+      "review_count": 10,
+      "review_count_state": "known",
+      "rating_confidence": 4.9304,
+      "relevance": {
+        "lexical": 0.875,
+        "llm_level": "strong_match",
+        "combined": 0.925
+      },
+      "reason": "Coffee & Tea Pots kategorisi; stokta; fiyat $88.00 – $118.00; 4.9 puan (10 değerlendirme); talep eşleşmesi: coffee, coffee maker, coffee pot, coffee_tea_pots.",
+      "evidence": {
+        "matched_on": [
+          "category_canonical",
+          "name"
+        ],
+        "matched_terms": [
+          "coffee",
+          "coffee maker",
+          "coffee pot",
+          "coffee_tea_pots",
+          "tea",
+          "turkish coffee",
+          "turkish coffee pot",
+          "turkish_coffee"
+        ]
+      },
+      "data_caveats": []
+    },
+    {
+      "rank": 2,
+      "id": "ALF-0025",
+      "name": "Hammered Solid Copper Stovetop Teapot, 1.6 Quart",
+      "url": "https://alfiqcopper.com/products/hammered-solid-copper-teapot-wooden-handle",
+      "price": {
+        "min": 109.0,
+        "max": null,
+        "is_range": false,
+        "currency": "USD",
+        "display": "$109.00"
+      },
+      "stock": "IN_STOCK",
+      "category_canonical": "Coffee & Tea Pots",
+      "category_inferred": null,
+      "rating": 4.9,
+      "review_count": null,
+      "review_count_state": "unknown",
+      "rating_confidence": 4.9607,
+      "relevance": {
+        "lexical": 0.8571,
+        "llm_level": "strong_match",
+        "combined": 0.9143
+      },
+      "reason": "Coffee & Tea Pots kategorisi; stokta; fiyat $109.00; 4.9 puan (değerlendirme sayısı bilinmiyor); talep eşleşmesi: coffee, coffee_tea_pots, stovetop teapot, tea.",
+      "evidence": {
+        "matched_on": [
+          "category_canonical",
+          "name"
+        ],
+        "matched_terms": [
+          "coffee",
+          "coffee_tea_pots",
+          "stovetop teapot",
+          "tea",
+          "teapot",
+          "turkish_coffee"
+        ]
+      },
+      "data_caveats": [
+        "Değerlendirme sayısı bilinmiyor (sıfır değil, bilinmiyor)."
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "ALF-0026",
+      "name": "Handmade Solid Copper Teapot, Engraved - 1.6 Quart",
+      "url": "https://alfiqcopper.com/products/handmade-engraved-dark-copper-teapot-stovetop",
+      "price": {
+        "min": 118.0,
+        "max": null,
+        "is_range": false,
+        "currency": "USD",
+        "display": "$118.00"
+      },
+      "stock": "IN_STOCK",
+      "category_canonical": "Coffee & Tea Pots",
+      "category_inferred": null,
+      "rating": null,
+      "review_count": 0,
+      "review_count_state": "zero",
+      "rating_confidence": null,
+      "relevance": {
+        "lexical": 0.8482,
+        "llm_level": "strong_match",
+        "combined": 0.9089
+      },
+      "reason": "Coffee & Tea Pots kategorisi; stokta; fiyat $118.00; henüz puanlanmamış; talep eşleşmesi: coffee, coffee_tea_pots, tea, teapot.",
+      "evidence": {
+        "matched_on": [
+          "category_canonical",
+          "name"
+        ],
+        "matched_terms": [
+          "coffee",
+          "coffee_tea_pots",
+          "tea",
+          "teapot",
+          "turkish_coffee"
+        ]
+      },
+      "data_caveats": [
+        "Katalogda puan bilgisi yok; ürün 'iyi puanlı' olarak sunulmuyor."
+      ]
+    }
+  ],
+  "fallback_alternatives": [
+    {
+      "id": "ALF-0020",
+      "name": "Hammered Pure Copper Water Bottle & Tumblers Gift Set",
+      "url": "https://alfiqcopper.com/products/hammered-pure-copper-water-bottle-tumblers-gift-set",
+      "price": {
+        "display": "$248.00"
+      },
+      "why_not_recommended": "valid candidate; combined relevance 0.63 ranks below the selected set (0.91)"
+    },
+    {
+      "id": "ALF-0039",
+      "name": "Infinity Twist Copper Open Cuff Bracelet",
+      "url": "https://alfiqcopper.com/products/infinity-twist-copper-open-cuff-bracelet",
+      "price": {
+        "display": "$49.00"
+      },
+      "why_not_recommended": "valid candidate; combined relevance 0.58 ranks below the selected set (0.91)"
+    },
+    {
+      "id": "ALF-0036",
+      "name": "Handmade Green Patina Copper Sink for Kitchen & Bathroom - Eco-Friendly Vessel with Drain Cap",
+      "url": "https://alfiqcopper.com/products/handmade-blue-patina-copper-sink-for-kitchen-bathroom-eco-friendly-pure-copper-vessel-with-drain-cap-copy-1",
+      "price": {
+        "display": "$231.00 – $531.00"
+      },
+      "why_not_recommended": "valid candidate; combined relevance 0.58 ranks below the selected set (0.91)"
+    },
+    {
+      "id": "ALF-0013",
+      "name": "Solid Copper Massage Oil Warmer Pot Set - Ayurveda Therapy Spa Accessory",
+      "url": "https://alfiqcopper.com/products/solid-copper-massage-oil-warmer-ayurveda-tool",
+      "price": {
+        "display": "$128.00"
+      },
+      "why_not_recommended": "valid candidate; combined relevance 0.58 ranks below the selected set (0.91)"
+    },
+    {
+      "id": "ALF-0014",
+      "name": "Handmade Copper Sauna Bucket & Ladle Set - Luxury Spa & Hammam Accessories",
+      "url": "https://alfiqcopper.com/products/handmade-copper-sauna-bucket-ladle-set",
+      "price": {
+        "display": "$148.00"
+      },
+      "why_not_recommended": "valid candidate; combined relevance 0.58 ranks below the selected set (0.91)"
+    }
+  ],
+  "budget_check": {
+    "applicable": false,
+    "not_applicable_reason": "no_budget_stated",
+    "sum_basis": "range_total",
+    "min_possible_total": 315.0,
+    "max_possible_total": 345.0,
+    "policy_applied": null,
+    "per_item_check": {
+      "applicable": false,
+      "cap_usd": null,
+      "all_items_within_cap": null
+    },
+    "basket_total_check": {
+      "applicable": false,
+      "limit_usd": null,
+      "within_total_budget": null
+    }
+  },
+  "meta": {
+    "catalog_source": "snapshot",
+    "snapshot_date": "2026-08-09",
+    "snapshot_sha256": "4d4d7e2a5aca0d066a7a3815590246da5ff40a0ad09423bb1d6d7cd369092651",
+    "catalog_currency": "USD",
+    "products_considered": 40,
+    "shortlist_size": 12,
+    "assessments_received": 12,
+    "unscored_candidates": [],
+    "match_level_weights": {
+      "strong_match": 1.0,
+      "possible_match": 0.7,
+      "weak_match": 0.4,
+      "irrelevant": 0.0
+    },
+    "assembly_strategy": "exhaustive",
+    "combinations_evaluated": 220,
+    "provider": "offline_heuristic",
+    "model": null,
+    "fallback_triggered": false,
+    "llm_calls": 0,
+    "transport_retries": 0,
+    "repair_attempts": 0,
+    "repairs": [],
+    "fx": {
+      "rate": null,
+      "source": null,
+      "as_of": null
+    },
+    "latency_ms": 119,
+    "data_quality_flags": [
+      "category_alias_mapped",
+      "category_inferred",
+      "category_missing",
+      "category_whitespace_case",
+      "name_whitespace",
+      "price_max_key_absent",
+      "price_parsed_from_string",
+      "price_range",
+      "rating_missing",
+      "rating_parsed_from_string",
+      "review_count_unknown",
+      "stock_spelling_normalized"
+    ],
+    "policies": {
+      "effective_max_results": 3,
+      "relevance_floor": 0.35,
+      "shortlist_size": 12,
+      "offline_level_thresholds": [
+        [
+          0.75,
+          "strong_match"
+        ],
+        [
+          0.5,
+          "possible_match"
+        ],
+        [
+          0.35,
+          "weak_match"
+        ],
+        [
+          0.0,
+          "irrelevant"
+        ]
+      ],
+      "tie_break_chain": [
+        "total combined relevance (desc)",
+        "aggregate rating confidence (desc)",
+        "basket total (asc)",
+        "product ids (lexicographic)"
+      ],
+      "prompt_versions_used": [
+        "shortlist_scoring.v1",
+        "scoring_repair.v1"
+      ],
+      "prompts_present_but_unused": [
+        "intent_enrichment.v1"
+      ]
+    }
+  }
+}

@@ -1,0 +1,317 @@
+# Turkish <-> English commerce concept map (deterministic multilingual normalization).
+#
+# WHAT THIS IS
+#   A small, domain-level bridge between Turkish user vocabulary and the English
+#   catalog vocabulary. It maps CONCEPTS to CONCEPTS (and to canonical catalog
+#   CATEGORIES, which are catalog vocabulary, not products).
+#
+# WHAT THIS IS NOT
+#   Not a translation service, not an embedding model, not an LLM. It contains
+#   NO product ids, NO complete user-query strings, and NO mapping whose target
+#   is a specific product. tests/test_lexicon_structure.py asserts all of this
+#   mechanically, and tests/test_lexicon_coverage.py asserts that every concept
+#   below is either exercised by a NON-official test query or is directly derived
+#   from catalog vocabulary.
+#
+# MATCHING
+#   Surface forms are compared with Turkish-aware casefolding plus longest-prefix
+#   and fuzzy comparison (Turkish is agglutinative: hediye / hediyelik / hediyesi,
+#   stok / stokta, kahve / kahvesi). See src/alfiq/textutils.py.
+#
+# KINDS
+#   category      -> implies one or more canonical catalog categories
+#   product_type  -> a kind of object, matched against product names
+#   occasion      -> why the purchase is happening
+#   modifier      -> qualitative wish (cheap, luxury, small, handmade)
+#   recipient     -> who it is for / buyer context
+#   stock         -> availability phrasing (consumed by the intent parser)
+#   quality       -> rating phrasing (consumed by the intent parser)
+#   budget        -> price phrasing (consumed by the intent parser)
+#   count         -> quantity words (consumed by the intent parser)
+#   generic       -> carries no discriminative signal ("product", "thing")
+
+version: 1
+
+concepts:
+
+  # ---------------------------------------------------------------- categories
+  - id: spa_wellness
+    kind: category
+    tr: [spa, kaplıca, hamam, sauna, wellness, masaj, pedikür, ayak banyosu, arınma, terapi]
+    en: [spa, wellness, sauna, hammam, massage, pedicure, foot bath, foot soaking, therapy, ayurveda, ayurvedic, detox, bath]
+    categories: ["Spa & Wellness"]
+
+  - id: drinkware
+    kind: category
+    tr: [bardak, içecek, matara, suluk, sürahi, kupa, içme]
+    en: [drinkware, glass, glasses, tumbler, tumblers, bottle, pitcher, jug, beverage, water]
+    categories: ["Copper Drinkware"]
+
+  - id: coffee_tea_pots
+    kind: category
+    tr: [kahve, çay, cezve, demlik, kahvelik]
+    en: [coffee, tea, teapot, coffee pot, coffee maker, stovetop teapot]
+    categories: ["Coffee & Tea Pots"]
+
+  - id: turkish_coffee
+    kind: category
+    tr: [türk kahvesi, türk kahve, cezve]
+    en: [turkish coffee, turkish coffee pot, coffee pot, cezve]
+    categories: ["Coffee & Tea Pots"]
+
+  - id: barware
+    kind: category
+    tr: [bar, kokteyl, buz kovası, buzluk]
+    en: [barware, bar, cocktail, goblet, ice bucket, ice]
+    categories: ["Barware"]
+
+  - id: kitchen
+    kind: category
+    tr: [mutfak, pişirme, fırın, kalıp, yemek]
+    en: [kitchen, cooking, bakeware, mold, molds, utensil, utensils, dining, cake, pastries]
+    categories: ["Kitchen Utensils"]
+
+  - id: oil_dispenser
+    kind: category
+    tr: [yağlık, zeytinyağı, yağ]
+    en: [oil, olive oil, dispenser, pourer, pouring]
+    categories: ["Oil Dispensers"]
+
+  - id: lighting
+    kind: category
+    tr: [aydınlatma, lamba, avize, sarkıt, ışık]
+    en: [light, lighting, pendant light, chandelier, lamp, hanging lamp]
+    categories: ["Copper Pendant Lights"]
+
+  - id: sink
+    kind: category
+    tr: [lavabo, evye, banyo lavabosu, banyo]
+    en: [sink, basin, vessel sink, vanity, bathroom]
+    categories: ["Sinks"]
+
+  - id: bullion
+    kind: category
+    tr: [külçe, külçe bakır, yatırım, saf metal]
+    en: [bullion, ingot, bullion bar, copper bar, fine copper]
+    categories: ["Copper Bullion Bars"]
+
+  - id: home_accessories
+    kind: category
+    tr: [ev aksesuarı, dekorasyon, aksesuar, evcil hayvan]
+    en: [home accessories, decorative, pet, pet bowl, pet dish]
+    categories: ["Home Accessories"]
+
+  - id: design_collection
+    kind: category
+    tr: [tasarım, koleksiyon, sanat, takı, bileklik, çerçeve]
+    en: [design, collection, art, engraving, bracelet, cuff, kit, frame]
+    categories: ["ALFIQ x Copper Design Collection"]
+
+  # ------------------------------------------------------------ product types
+  - id: bowl
+    kind: product_type
+    tr: [kase, leğen, çanak, tas]
+    en: [bowl, basin, tub]
+
+  - id: bottle
+    kind: product_type
+    tr: [şişe, matara, damacana]
+    en: [bottle, flask]
+
+  - id: cup
+    kind: product_type
+    tr: [bardak, kupa, fincan]
+    en: [glass, glasses, tumbler, tumblers, cup, mug, goblet]
+
+  - id: pot
+    kind: product_type
+    tr: [tencere, cezve, demlik, güğüm, ibrik]
+    en: [pot, teapot, kettle, pitcher, jug]
+
+  - id: bucket
+    kind: product_type
+    tr: [kova, kovası]
+    en: [bucket, pail, ladle]
+
+  - id: burner
+    kind: product_type
+    tr: [buhurdan, tütsülük, tütsü]
+    en: [incense, burner]
+
+  - id: warmer
+    kind: product_type
+    tr: [ısıtıcı, yağ ısıtıcı]
+    en: [warmer, heater]
+
+  - id: jewelry
+    kind: product_type
+    tr: [takı, bileklik, bilezik, kelepçe]
+    en: [bracelet, cuff, jewelry]
+
+  - id: set_multi
+    kind: product_type
+    tr: [set, takım, ikili, altılı]
+    en: [set, pair, piece, complete]
+
+  # -------------------------------------------------------------- material
+  - id: copper
+    kind: modifier
+    tr: [bakır, bakırdan, bakırdan yapılmış]
+    en: [copper, red copper, dark copper]
+
+  - id: brass
+    kind: modifier
+    tr: [pirinç, pirinçten]
+    en: [brass]
+
+  - id: dark_finish
+    kind: modifier
+    tr: [mat, siyah, koyu, antrasit]
+    en: [matte, dark]
+
+  - id: patina
+    kind: modifier
+    tr: [patina, yeşil patina, antika görünüm]
+    en: [patina, verdigris, green patina, vintage]
+
+  # -------------------------------------------------------------- occasions
+  - id: gift
+    kind: occasion
+    tr: [hediye, hediyelik, armağan, hediyesi, sürpriz]
+    en: [gift, present, gift set]
+
+  - id: wedding
+    kind: occasion
+    tr: [düğün, nikah, çeyiz, nişan]
+    en: [wedding, bridal, trousseau]
+
+  - id: new_home
+    kind: occasion
+    tr: [yeni ev, ev hediyesi, taşınma]
+    en: [housewarming, new home]
+
+  - id: birthday
+    kind: occasion
+    tr: [doğum günü, yaş günü]
+    en: [birthday]
+
+  - id: souvenir
+    kind: occasion
+    tr: [hatıra, hediyelik eşya, anı]
+    en: [souvenir, keepsake]
+
+  # -------------------------------------------------------------- recipients
+  - id: family_member
+    kind: recipient
+    tr: [anne, annem, baba, babam, eş, kardeş, arkadaş, arkadaşım, sevgili]
+    en: [mother, father, friend, partner, sibling]
+
+  - id: business_buyer
+    kind: recipient
+    tr: [işletme, işletmesi, otel, restoran, kafe, salon, işyeri, kurumsal, lobi]
+    en: [business, hotel, restaurant, cafe, salon, professional, commercial]
+
+  - id: host
+    kind: recipient
+    tr: [ev sahibi, misafir, konuk, davet, parti]
+    en: [host, guest]
+
+  # -------------------------------------------------------------- modifiers
+  - id: cheap
+    kind: modifier
+    tr: [ucuz, uygun fiyatlı, ekonomik, hesaplı]
+    en: [affordable, budget, inexpensive, cheap]
+
+  - id: luxury
+    kind: modifier
+    tr: [lüks, şık, zarif, kaliteli, özel]
+    en: [luxury, luxurious, elegant, premium, fine]
+
+  - id: handmade
+    kind: modifier
+    tr: [el yapımı, el işi, dövme, işlemeli]
+    en: [handmade, handcrafted, hammered, engraved, hand]
+
+  - id: small
+    kind: modifier
+    tr: [küçük, minik, ufak]
+    en: [small, mini, compact]
+
+  - id: large
+    kind: modifier
+    tr: [büyük, geniş, ağır]
+    en: [large, big, heavy, heavy-duty]
+
+  - id: eco
+    kind: modifier
+    tr: [çevreci, doğal, sürdürülebilir]
+    en: [eco, eco-friendly, natural, sustainable]
+
+  # -------------------------------------- parser-facing concepts (not scoring)
+  - id: in_stock_phrase
+    kind: stock
+    tr: [stok, stokta, stokta olsun, mevcut, hazırda, elde var]
+    en: [in stock, available, availability]
+
+  - id: well_rated_phrase
+    kind: quality
+    tr: [iyi puanlı, yüksek puanlı, puanı yüksek, çok yorumlu, beğenilen, popüler]
+    en: [well rated, highly rated, top rated, best reviewed, popular]
+
+  - id: budget_under
+    kind: budget
+    tr: [altında, altı, en fazla, maksimum, geçmeyen, aşmayan]
+    en: [under, below, less than, at most, maximum, up to]
+
+  - id: budget_total
+    kind: budget
+    tr: [bütçe, bütçeyle, bütçesi, toplam, toplamda, harcamak]
+    en: [budget, total, altogether, spend]
+
+  - id: currency_usd
+    kind: budget
+    tr: [dolar, usd, amerikan doları]
+    en: [dollar, dollars, usd]
+
+  - id: currency_try
+    kind: budget
+    tr: [tl, lira, türk lirası]
+    en: [turkish lira, try]
+
+  - id: currency_eur
+    kind: budget
+    tr: [euro, avro, eur]
+    en: [euro, euros]
+
+  - id: count_words
+    kind: count
+    tr: [bir, iki, üç, dört, beş, tane, adet, ürün önerisi]
+    en: [one, two, three, four, five, items]
+
+  - id: generic_item
+    kind: generic
+    tr: [ürün, şey, bir şey, öneri, seçenek, alternatif]
+    en: [product, item, thing, option, something, suggestion]
+
+  - id: recommend_verb
+    kind: generic
+    tr: [öner, önerir misin, tavsiye, arıyorum, istiyorum, lazım, bakıyorum, alacağım]
+    en: [recommend, suggest, looking for, need, want]
+
+# Turkish function words with no commercial signal. Stripped before scoring so
+# that "bir", "için", "olsun" never behave like content tokens.
+stopwords_tr:
+  [ve, veya, ile, için, bir, bu, şu, o, da, de, mi, mı, mu, mü, ki, ama, fakat,
+   çok, daha, en, gibi, kadar, sonra, önce, olan, olsun, olur, var, yok, ne,
+   nasıl, hangi, bana, bize, benim, bizim, birine, birisi, biri, kişi, kişiye,
+   olarak, olacak, oldu, gibi, ise, her, hepsi, tüm, bütün, herhangi, diğer,
+   başka, hiç, sadece, yalnızca, ayrıca, tek, çift, biraz, kadarı,
+   seven, sevenler, sevene, arıyorum, istiyorum, öner, önerir, misin, lütfen,
+   merhaba, selam, teşekkürler, acaba, şöyle, böyle, tane, adet]
+
+stopwords_en:
+  [a, an, the, and, or, for, with, to, of, in, "on", my, me, "i", is, are, some,
+   please, hello, hi, thanks, that, this, it, want, need, looking, recommend,
+   suggest, show, find, something, anything, under, below, less, than, most,
+   up, at, budget, total, dollar, dollars, usd, item, items, product, products,
+   each, every, all, both, any, other, just, only, about, around]

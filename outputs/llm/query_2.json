@@ -1,0 +1,288 @@
+{
+  "run_id": "71dc6f3e2971",
+  "timestamp": "2026-08-12T00:06:28Z",
+  "match_status": "exact_match",
+  "partial_reason": [],
+  "clarification": {
+    "required": false,
+    "reason_code": null,
+    "message": null
+  },
+  "query": {
+    "raw": "Bir spa işletmesi için 300 dolar bütçeyle 2 ürün öner",
+    "language": "tr",
+    "parsed_intent": {
+      "hard_constraints": {
+        "per_product": {
+          "max_price_per_item_usd": null,
+          "requires_in_stock": false,
+          "mandatory_category": null
+        },
+        "basket": {
+          "budget_amount_raw": 300.0,
+          "budget_currency_raw": "USD",
+          "total_budget_usd": 300.0,
+          "budget_interpretation": "total_for_all_items"
+        }
+      },
+      "soft_preferences": {
+        "buyer_context": "business_buyer",
+        "occasion": null,
+        "category_hints": [
+          "Spa & Wellness"
+        ],
+        "rating_preference": false
+      },
+      "provenance": {
+        "requested_item_count": "explicit_in_text",
+        "budget_currency_raw": "explicit_in_text",
+        "budget_amount_raw": "explicit_in_text",
+        "total_budget_usd": "explicit_in_text",
+        "category_hints": "inferred",
+        "buyer_context": "explicit_in_text"
+      }
+    },
+    "resolved_assumptions": [
+      "'300' is read as a TOTAL budget for the whole result because the request describes the buyer's budget rather than the individual product.",
+      "Category signals (Spa & Wellness) describe the recipient or occasion, so they rank results but never exclude a product."
+    ],
+    "intent_source": "deterministic"
+  },
+  "fulfillment": {
+    "requested_item_count": 2,
+    "effective_max_results": 3,
+    "delivered_item_count": 2,
+    "status": "fulfilled"
+  },
+  "budget_policy": "optimistic_disclosed",
+  "relevance_threshold": 0.35,
+  "recommendations": [
+    {
+      "rank": 1,
+      "id": "ALF-0013",
+      "name": "Solid Copper Massage Oil Warmer Pot Set - Ayurveda Therapy Spa Accessory",
+      "url": "https://alfiqcopper.com/products/solid-copper-massage-oil-warmer-ayurveda-tool",
+      "price": {
+        "min": 128.0,
+        "max": null,
+        "is_range": false,
+        "currency": "USD",
+        "display": "$128.00"
+      },
+      "stock": "IN_STOCK",
+      "category_canonical": "Spa & Wellness",
+      "category_inferred": null,
+      "rating": 5.0,
+      "review_count": 6,
+      "review_count_state": "known",
+      "rating_confidence": 4.9754,
+      "relevance": {
+        "lexical": 0.8482,
+        "llm_level": "strong_match",
+        "combined": 0.9089
+      },
+      "reason": "Spa & Wellness kategorisi; stokta; fiyat $128.00; 5.0 puan (6 değerlendirme); talep eşleşmesi: ayurveda, massage, spa, spa_wellness. Model notu: Ayurveda therapy spa accessory designed for spa operations.",
+      "evidence": {
+        "matched_on": [
+          "category_canonical",
+          "name"
+        ],
+        "matched_terms": [
+          "ayurveda",
+          "massage",
+          "spa",
+          "spa_wellness",
+          "therapy",
+          "wellness"
+        ]
+      },
+      "data_caveats": []
+    },
+    {
+      "rank": 2,
+      "id": "ALF-0014",
+      "name": "Handmade Copper Sauna Bucket & Ladle Set - Luxury Spa & Hammam Accessories",
+      "url": "https://alfiqcopper.com/products/handmade-copper-sauna-bucket-ladle-set",
+      "price": {
+        "min": 148.0,
+        "max": null,
+        "is_range": false,
+        "currency": "USD",
+        "display": "$148.00"
+      },
+      "stock": "IN_STOCK",
+      "category_canonical": "Spa & Wellness",
+      "category_inferred": null,
+      "rating": 5.0,
+      "review_count": 6,
+      "review_count_state": "known",
+      "rating_confidence": 4.9754,
+      "relevance": {
+        "lexical": 0.8429,
+        "llm_level": "strong_match",
+        "combined": 0.9057
+      },
+      "reason": "Spa & Wellness kategorisi; stokta; fiyat $148.00; 5.0 puan (6 değerlendirme); talep eşleşmesi: hammam, sauna, spa, spa_wellness. Model notu: Luxury spa and hammam accessories for wellness facilities.",
+      "evidence": {
+        "matched_on": [
+          "category_canonical",
+          "name"
+        ],
+        "matched_terms": [
+          "hammam",
+          "sauna",
+          "spa",
+          "spa_wellness",
+          "wellness"
+        ]
+      },
+      "data_caveats": []
+    }
+  ],
+  "fallback_alternatives": [
+    {
+      "id": "ALF-0006",
+      "name": "Handmade Dark Copper Pedicure Bowl - Luxurious Foot Soaking Bath & Spa Basin",
+      "url": "https://alfiqcopper.com/products/dark-copper-pedicure-bowl",
+      "price": {
+        "display": "$248.00 – $398.00"
+      },
+      "why_not_recommended": "cannot be substituted into the selected set without exceeding the total budget of 300 USD"
+    },
+    {
+      "id": "ALF-0010",
+      "name": "Handmade Solid Copper Foot Bath with Removable Footrest - Luxury Spa & Detox Soaking Basin",
+      "url": "https://alfiqcopper.com/products/handmade-solid-copper-foot-bath-with-removable-footrest",
+      "price": {
+        "display": "$348.00 – $548.00"
+      },
+      "why_not_recommended": "its own price alone exceeds the stated total budget of 300 USD under the optimistic_disclosed policy"
+    },
+    {
+      "id": "ALF-0012",
+      "name": "Verdigris Solid Copper Foot Bath Bowl & Pedicure Spa Basin",
+      "url": "https://alfiqcopper.com/products/handmade-verdigris-copper-foot-bath-bowl-pedicure-spa-basin",
+      "price": {
+        "display": "$448.00"
+      },
+      "why_not_recommended": "its own price alone exceeds the stated total budget of 300 USD under the optimistic_disclosed policy"
+    },
+    {
+      "id": "ALF-0011",
+      "name": "Handcrafted Raw Copper Pedicure Bowl - Hammered Ayurvedic Spa Tub with Removable Footrest",
+      "url": "https://alfiqcopper.com/products/handcrafted-silver-copper-pedicure-manicure-bowl-hammered-finish-with-removable-footrest-copy",
+      "price": {
+        "display": "$288.00 – $488.00"
+      },
+      "why_not_recommended": "cannot be substituted into the selected set without exceeding the total budget of 300 USD"
+    },
+    {
+      "id": "ALF-0009",
+      "name": "Luxurious Solid Copper Foot Soaking Bowl | Home Spa & Pedicure Essentials",
+      "url": "https://alfiqcopper.com/products/solid-copper-foot-bath-bowl-manicure-spa-washing-warming-relaxing-basin",
+      "price": {
+        "display": "$297.70 – $447.70"
+      },
+      "why_not_recommended": "cannot be substituted into the selected set without exceeding the total budget of 300 USD"
+    }
+  ],
+  "budget_check": {
+    "applicable": true,
+    "not_applicable_reason": null,
+    "sum_basis": "exact_total",
+    "min_possible_total": 276.0,
+    "max_possible_total": 276.0,
+    "policy_applied": "optimistic_disclosed",
+    "per_item_check": {
+      "applicable": false,
+      "cap_usd": null,
+      "all_items_within_cap": null
+    },
+    "basket_total_check": {
+      "applicable": true,
+      "limit_usd": 300.0,
+      "within_total_budget": true
+    }
+  },
+  "meta": {
+    "catalog_source": "snapshot",
+    "snapshot_date": "2026-08-09",
+    "snapshot_sha256": "4d4d7e2a5aca0d066a7a3815590246da5ff40a0ad09423bb1d6d7cd369092651",
+    "catalog_currency": "USD",
+    "products_considered": 40,
+    "shortlist_size": 12,
+    "assessments_received": 12,
+    "unscored_candidates": [],
+    "match_level_weights": {
+      "strong_match": 1.0,
+      "possible_match": 0.7,
+      "weak_match": 0.4,
+      "irrelevant": 0.0
+    },
+    "assembly_strategy": "exhaustive",
+    "combinations_evaluated": 66,
+    "provider": "llm:claude-sonnet-4-5-20250929",
+    "model": "claude-sonnet-4-5-20250929",
+    "fallback_triggered": false,
+    "llm_calls": 1,
+    "transport_retries": 0,
+    "repair_attempts": 0,
+    "repairs": [],
+    "fx": {
+      "rate": null,
+      "source": null,
+      "as_of": null
+    },
+    "latency_ms": 9820,
+    "data_quality_flags": [
+      "category_alias_mapped",
+      "category_inferred",
+      "category_missing",
+      "category_whitespace_case",
+      "name_whitespace",
+      "price_max_key_absent",
+      "price_parsed_from_string",
+      "price_range",
+      "rating_missing",
+      "rating_parsed_from_string",
+      "review_count_unknown",
+      "stock_spelling_normalized"
+    ],
+    "policies": {
+      "effective_max_results": 3,
+      "relevance_floor": 0.35,
+      "shortlist_size": 12,
+      "offline_level_thresholds": [
+        [
+          0.75,
+          "strong_match"
+        ],
+        [
+          0.5,
+          "possible_match"
+        ],
+        [
+          0.35,
+          "weak_match"
+        ],
+        [
+          0.0,
+          "irrelevant"
+        ]
+      ],
+      "tie_break_chain": [
+        "total combined relevance (desc)",
+        "aggregate rating confidence (desc)",
+        "basket total (asc)",
+        "product ids (lexicographic)"
+      ],
+      "prompt_versions_used": [
+        "shortlist_scoring.v1",
+        "scoring_repair.v1"
+      ],
+      "prompts_present_but_unused": [
+        "intent_enrichment.v1"
+      ]
+    }
+  }
+}
