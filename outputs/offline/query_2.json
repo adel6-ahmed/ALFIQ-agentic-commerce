@@ -1,6 +1,6 @@
 {
-  "run_id": "a1e725f413dd",
-  "timestamp": "2026-08-12T01:23:30Z",
+  "run_id": "427ea59a1909",
+  "timestamp": "2026-08-12T03:08:59Z",
   "match_status": "exact_match",
   "partial_reason": [],
   "clarification": {
@@ -206,6 +206,7 @@
   },
   "meta": {
     "catalog_source": "snapshot",
+    "live_status": null,
     "snapshot_date": "2026-08-09",
     "snapshot_sha256": "4d4d7e2a5aca0d066a7a3815590246da5ff40a0ad09423bb1d6d7cd369092651",
     "catalog_currency": "USD",
@@ -233,7 +234,7 @@
       "source": null,
       "as_of": null
     },
-    "latency_ms": 137,
+    "latency_ms": 138,
     "data_quality_flags": [
       "category_alias_mapped",
       "category_inferred",
