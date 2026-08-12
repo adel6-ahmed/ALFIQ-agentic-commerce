@@ -1,6 +1,6 @@
 {
-  "run_id": "8f24113c4df9",
-  "timestamp": "2026-08-12T02:24:38Z",
+  "run_id": "dc7a9b55d512",
+  "timestamp": "2026-08-12T02:35:07Z",
   "match_status": "exact_match",
   "partial_reason": [],
   "clarification": {
@@ -122,7 +122,7 @@
         "llm_level": "strong_match",
         "combined": 0.9057
       },
-      "reason": "Spa & Wellness kategorisi; stokta; fiyat $148.00; 5.0 puan (6 değerlendirme); talep eşleşmesi: hammam, sauna, spa, spa_wellness. Model notu: Luxury spa sauna and hammam accessory set.",
+      "reason": "Spa & Wellness kategorisi; stokta; fiyat $148.00; 5.0 puan (6 değerlendirme); talep eşleşmesi: hammam, sauna, spa, spa_wellness. Model notu: Luxury spa and hammam accessories for wellness facilities.",
       "evidence": {
         "matched_on": [
           "category_canonical",
@@ -221,7 +221,7 @@
       "irrelevant": 0.0
     },
     "assembly_strategy": "exhaustive",
-    "combinations_evaluated": 45,
+    "combinations_evaluated": 66,
     "provider": "llm:claude-sonnet-4-5-20250929",
     "model": "claude-sonnet-4-5-20250929",
     "fallback_triggered": false,
@@ -234,7 +234,7 @@
       "source": null,
       "as_of": null
     },
-    "latency_ms": 10157,
+    "latency_ms": 10112,
     "data_quality_flags": [
       "category_alias_mapped",
       "category_inferred",
