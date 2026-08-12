@@ -523,9 +523,15 @@ class Pipeline:
     ) -> RunMeta:
         snap = self.catalog.snapshot
         return RunMeta(
-            catalog_source="snapshot",
+            # Provenance must describe what was actually searched. A run over
+            # live data is NOT a snapshot run, and saying otherwise would be the
+            # same false-provenance claim that `outputs/llm/` exists to prevent.
+            catalog_source=self.catalog.origin,
             snapshot_date=snap.snapshot_date,
-            snapshot_sha256=snap.sha256,
+            # The checksum identifies the frozen file; it is meaningless as a
+            # description of live rows, so it is reported only for snapshot runs.
+            snapshot_sha256=snap.sha256 if self.catalog.origin == "snapshot" else None,
+            live_status=self.catalog.live_status,
             catalog_currency=snap.currency,
             products_considered=retrieval.considered,
             shortlist_size=len(retrieval.shortlist),

@@ -32,7 +32,7 @@ olarak üretilir.
 
 ```bash
 make install        # dependencies (editable install)
-make test           # 263 tests, no network
+make test           # 266 tests, no network
 make demo-offline   # the three official queries, zero credentials
 ```
 
@@ -166,7 +166,7 @@ Status labels: `Implemented — automatically tested` · `Implemented — manual
 | Extra | Layer-level invariant tests (from an independent mutation audit) | Implemented — automatically tested | `tests/test_invariant_layers.py` |
 | **Bonus** | Error handling, retry, logging | Implemented — automatically tested | `src/alfiq/logging_utils.py`, backoff+jitter in `anthropic_provider.py` · `logs/demo_offline.jsonl` (real run) |
 | **Bonus** | Repeatable / re-runnable flow | Implemented — automatically tested | `test_identical_inputs_produce_identical_business_results`, `test_shuffled_input_order_produces_an_identical_result` |
-| **Bonus** | Live source ingestion | Implemented — automatically tested | `src/alfiq/live.py`; `tests/test_live_source.py` (18 offline tests + 2 opt-in `@pytest.mark.integration`). Only the two permitted `products.json` endpoints; a live failure degrades to the snapshot and is reported. |
+| **Bonus** | Live source ingestion | Implemented — automatically tested | `src/alfiq/live.py`; `tests/test_live_source.py` (21 offline tests + 2 opt-in `@pytest.mark.integration`). Verified against the live storefront: 250 products fetched. Only the two permitted `products.json` endpoints; a live failure degrades to the snapshot and is reported. |
 | **Bonus** | Model Context Protocol | Implemented — automatically tested | `src/alfiq/mcp_server/server.py` · `tests/test_mcp_server.py` (13 tests, in-process SDK client session) |
 | Extra | HTTP service layer | Implemented — automatically tested | `src/alfiq/api/app.py` · `tests/test_api.py` (9 tests) |
 | Extra | Data-quality / anomaly report | Implemented — automatically tested | `src/alfiq/quality.py` · `outputs/data_quality_report.json` |
@@ -327,6 +327,12 @@ no review count, so live products keep `rating: null` with `review_count_state: 
 deliberately **not** merged with the snapshot's "zero reviews" state, so a live product can never be
 described as well-rated. Live records are mapped into the snapshot's own record shape and passed
 through the *same* `normalize_catalog`, so there is no parallel normalisation path to drift.
+Provenance stays truthful in both directions: a live run reports
+`catalog_source: "live"` and omits the snapshot checksum, because a checksum of the frozen file says
+nothing about live rows; a degraded run reports `catalog_source: "snapshot"` and states why in
+`meta.live_status`. This was found by inspecting a real `--source live` run that reported snapshot
+provenance alongside 250 live products, and is now pinned by
+`test_a_live_run_never_claims_snapshot_provenance`.
 
 ## Determinism
 
@@ -501,7 +507,7 @@ alfiq-agentic-commerce/
 ├── prompts/       versioned prompt files, not f-strings
 ├── src/alfiq/     ingest normalize intent retrieve scoring assemble reason
 │                  validate quality pipeline export cli + llm/ api/ mcp_server/
-├── tests/         263 tests: official, generalisation, adversarial, unit, MCP, API
+├── tests/         266 tests: official, generalisation, adversarial, unit, MCP, API
 ├── outputs/       offline/query_{1,2,3}.json, data_quality_report.json,
 │                  catalog_normalized.csv
 ├── logs/          a real structured log from an actual run

@@ -250,8 +250,15 @@ class FxInfo(BaseModel):
 
 
 class RunMeta(BaseModel):
+    #: "snapshot" for every graded run, "live" when the optional live source was
+    #: used. Never claims snapshot provenance for live rows.
     catalog_source: str = "snapshot"
+    #: Present only when the live source was requested; records whether it
+    #: succeeded or why the run degraded to the snapshot.
+    live_status: str | None = None
     snapshot_date: str | None = None
+    #: Only populated for snapshot runs; a checksum of the frozen file says
+    #: nothing about live rows.
     snapshot_sha256: str | None = None
     catalog_currency: str = "USD"
     products_considered: int = 0

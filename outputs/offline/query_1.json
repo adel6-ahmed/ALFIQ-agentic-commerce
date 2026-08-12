@@ -1,6 +1,6 @@
 {
-  "run_id": "0187c0b9ca5d",
-  "timestamp": "2026-08-11T23:45:05Z",
+  "run_id": "35995c933ffa",
+  "timestamp": "2026-08-12T01:23:30Z",
   "match_status": "exact_match",
   "partial_reason": [],
   "clarification": {
@@ -180,7 +180,7 @@
       "source": null,
       "as_of": null
     },
-    "latency_ms": 50,
+    "latency_ms": 45,
     "data_quality_flags": [
       "category_alias_mapped",
       "category_inferred",

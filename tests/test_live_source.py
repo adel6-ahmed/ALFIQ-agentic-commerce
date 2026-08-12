@@ -207,3 +207,36 @@ def test_live_collection_endpoint_is_reachable_and_parses():
         pytest.skip(f"live endpoint unavailable: {result.error}")
     assert result.products
     assert all(p.source == "live" for p in result.products)
+
+
+# --------------------------------------------------- provenance never lies
+def test_a_live_run_never_claims_snapshot_provenance():
+    """`catalog_source` must describe what was actually searched.
+
+    Found by inspecting a real `--source live` run: the output reported
+    `catalog_source: "snapshot"` alongside 250 LIVE- products and the frozen
+    file's checksum. That is the same false-provenance claim the `outputs/llm/`
+    rule exists to prevent, so it is now asserted here.
+    """
+    catalog = Catalog.load_live(client_factory=payload(shopify_product()))
+    response = Pipeline(catalog).run("spa için ürün")
+    assert response.meta.catalog_source == "live"
+    # A checksum of the frozen file says nothing about live rows.
+    assert response.meta.snapshot_sha256 is None
+    assert "live source ok" in (response.meta.live_status or "")
+
+
+def test_a_snapshot_run_still_reports_its_checksum():
+    response = Pipeline(Catalog.load()).run("spa için ürün")
+    assert response.meta.catalog_source == "snapshot"
+    assert response.meta.snapshot_sha256
+    assert response.meta.live_status is None
+
+
+def test_a_degraded_run_reports_snapshot_provenance_and_says_why():
+    """Degradation is honest in both directions: it IS a snapshot run now."""
+    catalog = Catalog.load_live(client_factory=lambda url: (_ for _ in ()).throw(OSError("down")))
+    response = Pipeline(catalog).run("spa için ürün")
+    assert response.meta.catalog_source == "snapshot"
+    assert response.meta.snapshot_sha256
+    assert "unavailable" in (response.meta.live_status or "")

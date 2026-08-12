@@ -178,3 +178,57 @@
 {"ts": "2026-08-11T23:45:06Z", "level": "INFO", "event": "shortlist_scored", "run_id": "434262fb5a3f", "provider": "offline_heuristic", "assessments": 12, "unscored": 0}
 {"ts": "2026-08-11T23:45:06Z", "level": "INFO", "event": "basket_assembled", "run_id": "434262fb5a3f", "strategy": "exhaustive", "combinations": 220, "selected": ["ALF-0027", "ALF-0025", "ALF-0026"]}
 {"ts": "2026-08-11T23:45:06Z", "level": "INFO", "event": "run_completed", "run_id": "434262fb5a3f", "match_status": "exact_match", "delivered": 3, "latency_ms": 119}
+{"ts": "2026-08-12T01:10:38Z", "level": "INFO", "event": "run_started", "run_id": "9ac31eac95b0", "query": "100 dolar altında, iyi puanlı, hediyelik bir ürün öner", "provider": "offline_heuristic"}
+{"ts": "2026-08-12T01:10:38Z", "level": "INFO", "event": "intent_parsed", "run_id": "9ac31eac95b0", "language": "tr", "requested_count": 1, "per_item_cap": 100.0, "total_budget": null, "requires_in_stock": false, "mandatory_category": null}
+{"ts": "2026-08-12T01:10:38Z", "level": "INFO", "event": "shortlist_built", "run_id": "9ac31eac95b0", "considered": 40, "eligible": 10, "shortlist": 10}
+{"ts": "2026-08-12T01:10:38Z", "level": "INFO", "event": "shortlist_scored", "run_id": "9ac31eac95b0", "provider": "offline_heuristic", "assessments": 10, "unscored": 0}
+{"ts": "2026-08-12T01:10:38Z", "level": "INFO", "event": "basket_assembled", "run_id": "9ac31eac95b0", "strategy": "exhaustive", "combinations": 6, "selected": ["ALF-0039"]}
+{"ts": "2026-08-12T01:10:38Z", "level": "INFO", "event": "run_completed", "run_id": "9ac31eac95b0", "match_status": "exact_match", "delivered": 1, "latency_ms": 47}
+{"ts": "2026-08-12T01:10:38Z", "level": "INFO", "event": "run_started", "run_id": "9ac31eac95b0", "query": "Bir spa işletmesi için 300 dolar bütçeyle 2 ürün öner", "provider": "offline_heuristic"}
+{"ts": "2026-08-12T01:10:38Z", "level": "INFO", "event": "intent_parsed", "run_id": "9ac31eac95b0", "language": "tr", "requested_count": 2, "per_item_cap": null, "total_budget": 300.0, "requires_in_stock": false, "mandatory_category": null}
+{"ts": "2026-08-12T01:10:38Z", "level": "INFO", "event": "shortlist_built", "run_id": "9ac31eac95b0", "considered": 40, "eligible": 40, "shortlist": 12}
+{"ts": "2026-08-12T01:10:38Z", "level": "INFO", "event": "shortlist_scored", "run_id": "9ac31eac95b0", "provider": "offline_heuristic", "assessments": 12, "unscored": 0}
+{"ts": "2026-08-12T01:10:38Z", "level": "INFO", "event": "basket_assembled", "run_id": "9ac31eac95b0", "strategy": "exhaustive", "combinations": 66, "selected": ["ALF-0013", "ALF-0014"]}
+{"ts": "2026-08-12T01:10:38Z", "level": "INFO", "event": "run_completed", "run_id": "9ac31eac95b0", "match_status": "exact_match", "delivered": 2, "latency_ms": 135}
+{"ts": "2026-08-12T01:10:38Z", "level": "INFO", "event": "run_started", "run_id": "9ac31eac95b0", "query": "Türk kahvesi seven birine hediye arıyorum, stokta olsun", "provider": "offline_heuristic"}
+{"ts": "2026-08-12T01:10:38Z", "level": "INFO", "event": "intent_parsed", "run_id": "9ac31eac95b0", "language": "tr", "requested_count": null, "per_item_cap": null, "total_budget": null, "requires_in_stock": true, "mandatory_category": null}
+{"ts": "2026-08-12T01:10:39Z", "level": "INFO", "event": "shortlist_built", "run_id": "9ac31eac95b0", "considered": 40, "eligible": 38, "shortlist": 12}
+{"ts": "2026-08-12T01:10:39Z", "level": "INFO", "event": "shortlist_scored", "run_id": "9ac31eac95b0", "provider": "offline_heuristic", "assessments": 12, "unscored": 0}
+{"ts": "2026-08-12T01:10:39Z", "level": "INFO", "event": "basket_assembled", "run_id": "9ac31eac95b0", "strategy": "exhaustive", "combinations": 220, "selected": ["ALF-0027", "ALF-0025", "ALF-0026"]}
+{"ts": "2026-08-12T01:10:39Z", "level": "INFO", "event": "run_completed", "run_id": "9ac31eac95b0", "match_status": "exact_match", "delivered": 3, "latency_ms": 105}
+{"ts": "2026-08-12T01:18:34Z", "level": "INFO", "event": "run_started", "run_id": "0afb66095056", "query": "100 dolar altında, iyi puanlı, hediyelik bir ürün öner", "provider": "offline_heuristic"}
+{"ts": "2026-08-12T01:18:34Z", "level": "INFO", "event": "intent_parsed", "run_id": "0afb66095056", "language": "tr", "requested_count": 1, "per_item_cap": 100.0, "total_budget": null, "requires_in_stock": false, "mandatory_category": null}
+{"ts": "2026-08-12T01:18:34Z", "level": "INFO", "event": "shortlist_built", "run_id": "0afb66095056", "considered": 40, "eligible": 10, "shortlist": 10}
+{"ts": "2026-08-12T01:18:34Z", "level": "INFO", "event": "shortlist_scored", "run_id": "0afb66095056", "provider": "offline_heuristic", "assessments": 10, "unscored": 0}
+{"ts": "2026-08-12T01:18:34Z", "level": "INFO", "event": "basket_assembled", "run_id": "0afb66095056", "strategy": "exhaustive", "combinations": 6, "selected": ["ALF-0039"]}
+{"ts": "2026-08-12T01:18:34Z", "level": "INFO", "event": "run_completed", "run_id": "0afb66095056", "match_status": "exact_match", "delivered": 1, "latency_ms": 47}
+{"ts": "2026-08-12T01:18:34Z", "level": "INFO", "event": "run_started", "run_id": "0afb66095056", "query": "Bir spa işletmesi için 300 dolar bütçeyle 2 ürün öner", "provider": "offline_heuristic"}
+{"ts": "2026-08-12T01:18:34Z", "level": "INFO", "event": "intent_parsed", "run_id": "0afb66095056", "language": "tr", "requested_count": 2, "per_item_cap": null, "total_budget": 300.0, "requires_in_stock": false, "mandatory_category": null}
+{"ts": "2026-08-12T01:18:35Z", "level": "INFO", "event": "shortlist_built", "run_id": "0afb66095056", "considered": 40, "eligible": 40, "shortlist": 12}
+{"ts": "2026-08-12T01:18:35Z", "level": "INFO", "event": "shortlist_scored", "run_id": "0afb66095056", "provider": "offline_heuristic", "assessments": 12, "unscored": 0}
+{"ts": "2026-08-12T01:18:35Z", "level": "INFO", "event": "basket_assembled", "run_id": "0afb66095056", "strategy": "exhaustive", "combinations": 66, "selected": ["ALF-0013", "ALF-0014"]}
+{"ts": "2026-08-12T01:18:35Z", "level": "INFO", "event": "run_completed", "run_id": "0afb66095056", "match_status": "exact_match", "delivered": 2, "latency_ms": 136}
+{"ts": "2026-08-12T01:18:35Z", "level": "INFO", "event": "run_started", "run_id": "0afb66095056", "query": "Türk kahvesi seven birine hediye arıyorum, stokta olsun", "provider": "offline_heuristic"}
+{"ts": "2026-08-12T01:18:35Z", "level": "INFO", "event": "intent_parsed", "run_id": "0afb66095056", "language": "tr", "requested_count": null, "per_item_cap": null, "total_budget": null, "requires_in_stock": true, "mandatory_category": null}
+{"ts": "2026-08-12T01:18:35Z", "level": "INFO", "event": "shortlist_built", "run_id": "0afb66095056", "considered": 40, "eligible": 38, "shortlist": 12}
+{"ts": "2026-08-12T01:18:35Z", "level": "INFO", "event": "shortlist_scored", "run_id": "0afb66095056", "provider": "offline_heuristic", "assessments": 12, "unscored": 0}
+{"ts": "2026-08-12T01:18:35Z", "level": "INFO", "event": "basket_assembled", "run_id": "0afb66095056", "strategy": "exhaustive", "combinations": 220, "selected": ["ALF-0027", "ALF-0025", "ALF-0026"]}
+{"ts": "2026-08-12T01:18:35Z", "level": "INFO", "event": "run_completed", "run_id": "0afb66095056", "match_status": "exact_match", "delivered": 3, "latency_ms": 107}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "run_started", "run_id": "2ba6eac02012", "query": "100 dolar altında, iyi puanlı, hediyelik bir ürün öner", "provider": "offline_heuristic"}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "intent_parsed", "run_id": "2ba6eac02012", "language": "tr", "requested_count": 1, "per_item_cap": 100.0, "total_budget": null, "requires_in_stock": false, "mandatory_category": null}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "shortlist_built", "run_id": "2ba6eac02012", "considered": 40, "eligible": 10, "shortlist": 10}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "shortlist_scored", "run_id": "2ba6eac02012", "provider": "offline_heuristic", "assessments": 10, "unscored": 0}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "basket_assembled", "run_id": "2ba6eac02012", "strategy": "exhaustive", "combinations": 6, "selected": ["ALF-0039"]}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "run_completed", "run_id": "2ba6eac02012", "match_status": "exact_match", "delivered": 1, "latency_ms": 45}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "run_started", "run_id": "2ba6eac02012", "query": "Bir spa işletmesi için 300 dolar bütçeyle 2 ürün öner", "provider": "offline_heuristic"}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "intent_parsed", "run_id": "2ba6eac02012", "language": "tr", "requested_count": 2, "per_item_cap": null, "total_budget": 300.0, "requires_in_stock": false, "mandatory_category": null}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "shortlist_built", "run_id": "2ba6eac02012", "considered": 40, "eligible": 40, "shortlist": 12}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "shortlist_scored", "run_id": "2ba6eac02012", "provider": "offline_heuristic", "assessments": 12, "unscored": 0}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "basket_assembled", "run_id": "2ba6eac02012", "strategy": "exhaustive", "combinations": 66, "selected": ["ALF-0013", "ALF-0014"]}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "run_completed", "run_id": "2ba6eac02012", "match_status": "exact_match", "delivered": 2, "latency_ms": 137}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "run_started", "run_id": "2ba6eac02012", "query": "Türk kahvesi seven birine hediye arıyorum, stokta olsun", "provider": "offline_heuristic"}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "intent_parsed", "run_id": "2ba6eac02012", "language": "tr", "requested_count": null, "per_item_cap": null, "total_budget": null, "requires_in_stock": true, "mandatory_category": null}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "shortlist_built", "run_id": "2ba6eac02012", "considered": 40, "eligible": 38, "shortlist": 12}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "shortlist_scored", "run_id": "2ba6eac02012", "provider": "offline_heuristic", "assessments": 12, "unscored": 0}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "basket_assembled", "run_id": "2ba6eac02012", "strategy": "exhaustive", "combinations": 220, "selected": ["ALF-0027", "ALF-0025", "ALF-0026"]}
+{"ts": "2026-08-12T01:23:30Z", "level": "INFO", "event": "run_completed", "run_id": "2ba6eac02012", "match_status": "exact_match", "delivered": 3, "latency_ms": 110}
